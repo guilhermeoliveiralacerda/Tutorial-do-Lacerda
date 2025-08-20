@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Links</title>
+    <link rel="shortcut icon" href="img/6ff19c659aacea1e738c307d535e3ab91466e6a4ba800c467145049c1ad60444.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <h1>Criando links</h1> 
+      <div class="padrao">
+         <h2>TAGS usadas</h2>
+         <p>Use a tag &lt;a href="">&lt;/a &gt; para criar um link</p>
+      </div>
+
+      <br>
+      
+      <div class="padrao">
+         <h2>Liks Externos</h2>
+         <ol>
+            <li>Primeiro crie a tag </li>
+            <li>Entre as aspas, digite o site que deseje que o link envie o usuario</li>
+            <li>Entre o ><  digite o que deseja que apareça escrito onde a pessoa ira apertar</li>
+            <li>Para que o navegador crie outra aba, após as aspas do link digite target='_blank'</li>
+            <li>Logo após as aspas do target, digite rel="external"</li>
+         </ol>
+         <h2>Exemplo da tag</h2>
+         <p>&lt;a href="https://www.youtube.com/" target="_blank" rel="external">Clique aqui para acessar o youtube&lt;/a></p>
+      
+         <h2>Como deve ficar</h2>
+         <p><a href="https://www.youtube.com/" target="_blank" rel="external">Clique aqui para acessar o youtube</a></p>
+      </div>
+
+      <br>
+
+      <div class="padrao">
+         <h2>Links Internos</h2>
+         <p>Um link interno é um link que irá levar de seu site para seu próprio site</p>
+
+         <ol>
+            <li>Para criar um link interno use a tag &lt; a href="">&lt;/a &gt; </li>
+            <li>Entre o &gt;&lt; escreva oque irá aparecer onde o usuário irá clicar</li>
+            <li>Entre as aspas, escreva o local do arquivo, uma dica é apertar CTRL+ESPAÇO para abrir as opções</li>
+            <li>Sempre fique atento do local da pasta</li>
+            <li>Caso o arquivo esteja numa pasta anterior a atual, utilize "../" para acessar pastas anteriores.</li>
+         </ol>
+
+         <h2>Exemplo de tag</h2>
+         <p>&lt;a href="main.html">Clique aqui para voltar para a pagina principal&lt;/a></p>
+
+         <h2>Como deve ficar</h2>
+         <p><a href="main.html">Clique aqui para voltar para a pagina principal</a></p>
+      </div>
+
+      <br>
+
+      <div class="padrao">
+         <h2>Links para arquivos</h2>
+         <ol>
+            <li>Primeiro abra a tag &lt;a href="">&lt;/a &gt; </li>
+            <li>Entre &lt;&gt; escreva oque irá aparecer onde o usuario irá clicar</li>
+            <li>Entre as aspas coloque o local do arquivo</li>
+            <li>Após as aspas do local do arquivo, digite type="application/ tipo do arquivo" </li>
+            <li>Cada arquivo, recebe um application diferente, para descobrir use <a href="https://www.iana.org/assignments/media-types/media-types.xhtml" target="_blank" rel="external">este site.</a></li>
+            <li>Para pesquisar o nome do arquivo, use CTRL+G para poder pesquisar o arquivo.</li>
+         </ol>
+
+         <h2>Exemplo da tag</h2>
+         <p>&lt;ahref="local do arquivo" type="Tipo do arquivo">O que irá aparecer para o usuario&lt;a></p>
+         <h2>demonstração própria</h2>
+         <p>&lt;a href="img/pdf_sample_2.pdf" type="application.pdf">Clique aqui para abrir o pdf&lt;/a></p>
+         <h2>Como deve ficar</h2>
+         <p><a href="img/pdf_sample_2.pdf" type="application.pdf">Clique aqui para abrir o pdf</a></p>
+      </div>
+
+      <br>
+
+      <div class="padrao">
+         <h2>Criando um link em uma imagem</h2>
+         <ol>
+            <li>Primeiro você adiciona a tag &lt;a href="">&lt;/a>   </li>
+            <li>Coloque o link desejado como se fosse um link qualquer</li>
+            <li>No local onde era pra ser o texto em que a pessoa iria clicar, use a tag &lt;img src="" alt=""> e coloque a imagem desejada</li>
+            <li>Caso não lembre como adicionar uma imagem, volte para a sessão de imagens</li>
+         </ol>
+
+         <h2>Exemplo de código</h2>
+         <p>&lt;a href="https://www.youtube.com/" target="_blank" rel="external">&lt;img src="img/yout.png" alt="foto do youtube">&lt;/a></p>
+
+         <h2>Como deve ficar</h2>
+         <p><a href="https://www.youtube.com/" target="_blank" rel="external"><img src="img/yout.png" alt="foto do youtube"></a></p>
+      </div>
+
+      <br><br><hr><br><br>
+      
+      <div class="link">
+         <a href="listas.html"><strong>&larr;</strong> Listas</a>
+         
+         <a href="index.html" class="centro">Página principal</a>
+      
+         <a href="audio.html">Audios <strong>&rarr;</strong></a>
+      </div>
+</body>
+</html>

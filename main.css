@@ -1,0 +1,83 @@
+@charset "utf-8";
+
+body {
+  margin: 0;          /* Remove margens padrão que podem causar rolagem */
+  padding: 0;
+  overflow-x: hidden; /* Impede barra de rolagem horizontal */
+}
+
+
+.galeria{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.galeria h1{
+    background-color: blanchedalmond;
+    width: 300px;
+    height: auto;
+    border: 2px solid darkorange;
+    border-radius: 10px;
+    transition: transform 0.4s;
+    padding: 5px;
+    color: black;
+}
+
+.galeria a{
+    text-decoration: none;
+    transition: transform 0.7s;
+}
+
+.galeria img{
+    width: 250;
+    height: auto;
+    margin-top: 15px;
+    border: 2 black;
+    object-fit: cover;
+    border-radius: 7px;
+    transition: transform 0.7s;
+    transform: none;
+}
+
+.galeria a:hover{
+    transform: scale(1.20);
+}
+
+img{
+    width: 200px;
+}
+
+.link{
+    display: flex;                   /* Ativa o flexbox */
+    justify-content: space-between;  /* Deixa o primeiro à esquerda e o último à direita */
+    align-items: center;             /* Alinha no eixo vertical */
+    width: 100%;                     /* Ocupa toda a largura */         
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.link a{
+    text-decoration: none;         /* Remove o sublinhado */
+    color: darkorange;
+    font-size: 18px;
+    margin-bottom: 10px;
+    margin-inline-start: 50px;
+    margin-inline-end: -200px;
+}
+
+
+.listas {
+    text-decoration: none;
+    color: darkorange;
+    font-size: 18px;
+}
+
+
+.centro{
+    margin: auto;
+}
+
+

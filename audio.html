@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio</title>
+    <link rel="shortcut icon" href="img/28682f97cfa9cf13c4e0a4be6f146b497912c5431592c2d766efbab668dca9c1.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <h1>Como adicionar um arquivo de audio </h1>
+    <div class="padrao">
+        <h2>Tags usadas</h2>
+        <p>   &lt;audio>&lt;/audio &gt;   </p>
+        <p> &lt;source src="" type=""&gt; </p>
+    </div>
+
+<br>
+
+    <div class="padrao">
+        <h2>Criando um audio</h2>
+        <ol>
+            <li>Primeiro você cria a tag de audio</li>
+            <li>quando criar irá aparecer algo assim: &lt;audio src="">&lt;/audio&gt; , porém queremos apenas a tag de audio, então apague o src="" - o resultado final deve ser &lt;audio>&lt;/audio&gt; </li>
+            <li>Entre as tags de audio, de um enter</li>
+            <li>Agora adicione o comando &lt;source src="" type=""&gt; </li>
+            <li>Dentro das aspas do SRC, coloque o local do arquivo</li>
+            <li>Dentro das aspas do TYPE, coloque o tipo do arquivo de audio</li>
+            <ul>
+                <li>Para audios em MP3 use o TYPE: audio/mpeg</li>
+                <li>Para audios em MP4 use o TYPE: audio/mp4</li>
+                <li>Para audios em OGG use o TYPE: audio/ogg</li>
+                <li>Para audios em WAV use o TYPE: audio/wav</li>
+                <p>É sempre bom colocar os audios mp3 e ogg, em ultimo caso coloque wav, pois ele pesa muito</p>
+                <p>Além disso é muito recomendado colocar mais de um tipo de audio, pois dependendo do navegador ele pode não aceitar um tipo especifico</p>
+                <p>Para cada tipo de audio, apenas repita o comando listado a cima, o navegador sempre tentará primeiro o que foi digitado primeiro</p>
+            </ul>
+            <li>Agora que o audio foi adicionado, para criar o player, dentro da primeira tag do AUDIO, digite o comando CONTROLS</li>
+        </ol>
+    </div>
+
+    <br>
+
+    <div class="padrao">
+        <h2>No final deverá ficar assim:</h2>
+                                                <pre><code>
+                                                &lt;audio controls&gt;
+                                                    &lt;source src="local do arquivo MP3" type="audio/mpeg"&gt;
+                                                    &lt;source src="local do arquivo MP4" type="audio/mp4"&gt;
+                                                    &lt;source src="local do arquivo OGG" type="audio/ogg"&gt;
+                                                &lt;/audio&gt;
+                                                </code></pre>
+
+
+
+    <h2>Exemplo de código local simples:</h2>
+    <p>&lt;audio src="audio/Y2mate.mx-Joji - Glimpse Of Us _ LEGENDADO_TRADUÇÃO(720p).mp4" controls>&lt;/audio></p>
+
+    <h2>Como deve ficar:</h2>
+    <div class="music">
+        <audio src="audio/Y2mate.mx-Joji - Glimpse Of Us _ LEGENDADO_TRADUÇÃO(720p).mp4" controls ></audio>
+    </div>
+
+
+
+    </div>
+
+    <br><br><hr><br><br>
+    
+      <div class="link">
+         <a href="Links.html"><strong>&larr;</strong> Links</a>
+         
+         <a href="index.html" class="centro">Página principal</a>
+      
+         <a href="imagens.html">imagens <strong>&rarr;</strong></a>
+      </div>
+    
+</body>
+</html>

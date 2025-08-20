@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listas</title>
+    <link rel="shortcut icon" href="img/28682f97cfa9cf13c4e0a4be6f146b497912c5431592c2d766efbab668dca9c1.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+       <h1>Criando listas</h1>
+         <div class="padrao">
+            <h2>Tags importantes para listas</h2>
+            <p>Use a tag OL sempre que quiser criar uma lista organizada</p>
+            <p>Use a tag UL sempre que quiser criar uma lista desorganizada(que não possui sequencia)</p>
+            <p>Use a tag LI sempre que for colocar um item na lista</p>
+            <p>Use a tag DL para começar a lista. DL = Definition list </p>
+            <p>Use a tag DT para colocar o termo que irá ser definido. DT = Definition Term</p>
+            <p>Use a tag DD para colocar a descrição do termo. DD = Definitions desciption</p> 
+            <p>Use a tag TYPE para definir o tipo de lista</p>
+            <p>Use a tag START para definir o começo da lista</p>
+         </div>
+
+         <br>
+
+         <div class="padrao">
+            <h2>Passo a passo de como criar uma lista organizada numericamente:</h2>
+            <ol>
+               <li>Primeiro criamos a lista usando a tag OL</li>
+               <li>Depois criamos a tag LI para cada item da lista, que nada mais é que list item ou item da lista</li>
+               <li>Depois que criamos a tag, colocamos o texto no meio das tags</li>
+               <li>E no final, vamos escrevendo os itens da maneira que quisermos</li>
+
+                  </ol>
+                  
+                  <h2>Exemplo do código</h2>
+               <pre style="margin: auto;"><code>
+   &lt;ol>
+      &lt;li>Item 1&lt;/li>
+      &lt;li>Item 2&lt;/li>
+      &lt;li>Item 3&lt;/li>
+      &lt;li>Item 4&lt;/li>
+   &lt;/ol>
+               </code></pre>
+
+               <h2>Como deve ficar</h2>
+               <ol>
+                  <li>Item 1</li>
+                  <li>Item 2</li>
+                  <li>Item 3</li>
+                  <li>Item 4</li>
+               </ol>
+         </div>
+
+         <br>
+
+         <div class="padrao">
+            <h2>Criando uma lista organizada diferente</h2>
+            <h3>O que é uma lista organizada diferente?</h3>
+            <p>Uma lista organizada diferente, é uma lista onde ao invés de numeros, ela segue em ordem alfabética maiuscula e minuiscula, e em alfabeto romano maiusculo ou minusculo.</p>
+            <p>Para criar uma lista organizada diferente seguimos os passos:</p>
+            <ol>
+               <li>Primeiro criamos a lista usando o comando OL</li>
+               <li>Depois no primeiro comando &lt; OL &gt;;, utilizamos o comando STYLE para definir o tipo</li>
+               <li>Deve ficar como &lt; OL TYPE="" &gt;</li>
+               <li>Nas aspas após o TYPE definimos o tipo de lista</li>
+               <li>Para criar uma lista em ordem alfabetica maiuscula, usamos o "A" maiusculo</li>
+               <li>Para criar uma lista em ordem alfabetica minuscula, usamos o "a" minusculo</li>
+               <li>Para criar uma lista em ordem alfabetica romana maiuscula, usamos o "I" maiusculo</li>
+               <li>Para criar uma lista em ordem alfabetica romana minuscula, usamos o "i" minusculo</li>
+               <li>Caso queira definir onde começa a lista, utilize o comando START</li>
+            </ol>
+
+            <h2>Exemplo do código</h2>
+
+                           <pre style="margin: auto;"><code>
+&lt;ol type="A">
+      &lt;li>Item 1&lt;/li>
+      &lt;li>Item 2&lt;/li>
+      &lt;li>Item 3&lt;/li>
+      &lt;li>Item 4&lt;/li>
+&lt;/ol>
+               </code></pre>
+
+               <h2>Como deve ficar</h2>
+
+               <ol type="A">
+                  <li>Item 1</li>
+                  <li>Item 2</li>
+                  <li>Item 3</li>
+                  <li>Item 4</li>
+               </ol>
+
+         </div>
+
+         <br>
+
+         <div class="padrao">
+            <h2>Criando uma lista não organizada</h2>
+            <h3>Uma lista não organizada, nada mais é do que uma lista onde não existe uma sequencia, apenas coisas que devem ser feitas, itens, etc.</h3>
+            <ul>
+               <li>Para criar umas lista não organizada você deve começar usando a tag UL</li>
+               <li>Após isso, use a tag LI para adicionar os itens que deseja</li>
+               <li>Pronto, você criou sua lista não organizada</li>
+            </ul>
+
+            <h2>Exemplo do Código</h2>
+               <pre style="margin: auto;"><code>
+   &lt;ol>
+      &lt;li>Item 1&lt;/li>
+      &lt;li>Item 2&lt;/li>
+      &lt;li>Item 3&lt;/li>
+      &lt;li>Item 4&lt;/li>
+   &lt;/ol>
+               </code></pre>
+               
+            <h2>Como deve ficar</h2>
+
+            <ul>
+               <li>Item 1</li>
+               <li>Item 2</li>
+               <li>Item 3</li>
+               <li>Item 4</li>
+            </ul>
+
+         </div>
+
+         <br>
+
+         <div class="padrao">
+            <h2>Criando uma lista de definições</h2>
+            <h3>Tags usadas</h3>
+            <ol>
+               <li>Use a tag DL para abrir a lista</li>
+               <li>Use a tag DT para adicionar um termo</li>
+               <li>Use a tag DD para colocar a definição do termo</li>
+            </ol>
+
+            <h2>Exemplo do Código</h2>
+
+            <pre>
+               <code>
+&lt;dl>
+   &lt;dt>Termo 1&lt;/dt>
+   &lt;dd>Descrição do termo 1&lt;/dd>
+   &lt;dt>Termo 2&lt;/dt>
+   &lt;dd>Descrição do termo 2&lt;/dd>
+&lt;/dl>
+               </code>
+            </pre>
+
+            <h2>Como deve ficar</h2>
+
+            <dl>
+               <dt>Termo 1</dt>
+               <dd>Descrição do termo 1</dd>
+               <dt>Termo 2</dt>
+               <dd>Descrição do termo 2</dd>
+            </dl>
+         </div>
+
+
+
+         <br><br><hr><br>
+
+      <div class="link">
+         <a href="Texto.html"><strong>&larr;</strong> Texto </a>
+         
+         <a href="index.html" class="centro">Página principal</a>
+      
+         <a href="links.html">Links <strong>&rarr;</strong></a>
+      </div>
+
+</body>
+</html>

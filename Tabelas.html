@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Tabelas</title>
+   <link rel="stylesheet" href="style.css">
+   <link rel="shortcut icon" href="img/28682f97cfa9cf13c4e0a4be6f146b497912c5431592c2d766efbab668dca9c1.png" type="image/x-icon">
+   <link rel="stylesheet" href="main.css">
+   <style>
+      h2{
+         margin: auto;
+         font-size: 40;
+         background-color: blanchedalmond;
+         border-radius: 50px;
+         padding: 15px;
+         width: 1100px;
+         color: darkorange;
+      }
+      
+
+
+
+      .seila{
+         margin: auto;
+         font-size: 40;
+         background-color: blanchedalmond;
+         border-radius: 50px;
+         padding: 30px;
+         width: 1100px;
+         color: darkorange;
+         text-align: center;
+      }
+
+      li{
+         color: black;
+      }
+   </style>
+</head>
+<body>
+<h1>Criando Tabelas</h1>
+
+   <h2 class="seila">Tags usadas
+   <ul style="font-weight: normal;">
+      <li> &lt;table>&lt;/table &gt; </li>
+      <li> &lt;tr>&lt;/tr> </li>
+      <li> &lt;th>&lt;/th> </li>
+      <li> &lt;td>&lt;/td> </li>
+   </ul>
+   </h2>
+
+<br>
+
+   <h2>Comandos usados
+<ul style="font-weight: normal;">
+   <li> Border </li>
+   <li> Colspan</li>
+</ul>
+   </h2>
+
+   <br>
+
+   <h2>Criando uma tabela
+   <ol style="font-weight: normal;">
+      <li>Primeiro use a tag TABLE para iniciar a criação da tabela -- todos os dados serão escritos dentro desta tag</li>
+      <li>Dentro da tag TABLE, use o comando BORDER para definir as bordas da tabela</li>
+      <li>Use a tag TR para criar uma linha da tabela</li>
+      <li>Dentro da tag TR você pode usar duas tags, TH ou TD</li>
+      <li><ul>
+         <li>Use a tag TH quando for criar uma linha de titulo</li>
+         <li>Use a tag TD para criar uma linha de texto</li>
+      </ul></li>
+      <li>Para definir quantas celulas serão usadas por item, use o comando COLSPAN</li>
+   </ol>
+   </h2>
+
+
+   <br>
+
+<div class="padrao">
+      <h2> Código da tabela</h2>
+                                                                  <pre><code>
+                                                               &lt;table border="5px">
+                                                               &lt;tr>
+                                                                  &lt;th>Cantina cólégio Progressão&lt;/th&gt;
+                                                               &lt;/tr>
+                                                               &lt;tr>
+                                                                  &lt;th colspan="3">Salgados&lt;/th>
+                                                               &lt;/tr>
+                                                               &lt;tr>
+                                                                  &lt;td>Nomes&lt;/td>
+                                                                  &lt;td>Levando 1&lt;/td>
+                                                                  &lt;td>Levando 2&lt;/td>
+                                                               &lt;/tr>
+                                                               &lt;tr>
+                                                                  &lt;td>Coxinha&lt;/td>
+                                                                  &lt;td>R$10.00&lt;/td>
+                                                                  &lt;td>RS$18.50&lt;/td>
+                                                               &lt;/tr>
+                                                               &lt;tr>
+                                                                  &lt;td>Empada&lt;/td>
+                                                                  &lt;td>R$9.00&lt;/td>
+                                                                  &lt;td>R$16.50&lt;/td>
+                                                               &lt;/tr>
+                                                               &lt;tr>
+                                                                  &lt;th colspan="3">Doces&lt;/th>
+                                                               &lt;/tr>
+                                                               &lt;tr>
+                                                                  &lt;td>Croissant&lt;/td>
+                                                                  &lt;td>R$15.00&lt;/td>
+                                                                  &lt;td>R$18.50&lt;/td>
+                                                               &lt;/tr>
+                                                               &lt;tr>
+                                                                  &lt;td>Bolo&lt;/td>
+                                                                  &lt;td>R$7.00&lt;/td>
+                                                                  &lt;td>R$12.50&lt;/td>
+                                                               &lt;/tr>
+                                                               &lt;/table&gt;
+                                                                  </code></pre>
+                                                            </div>
+                                                            
+   
+<br>
+         <div class="padrao">
+            <h2 style="color: darkorange;">Como essa tabela deverá ficar</h2>
+                  <table border="5px">
+                              <tr>
+                     <th colspan="3">Cantina cólégio Progressão</th>
+                  </tr>
+                  <tr>
+                     <th colspan="3">Salgados</th>
+                  </tr>
+                  <tr>
+                     <td>Nomes</td>
+                     <td>Levando 1</td>
+                     <td>Levando 2</td>
+                  </tr>
+                  <tr>
+                     <td>Coxinha</td>
+                     <td>R$10.00</td>
+                     <td>RS$18.50</td>
+                  </tr>
+                  <tr>
+                     <td>Empada</td>
+                     <td>R$9.00</td>
+                     <td>R$16.50</td>
+                  </tr>
+                  <tr>
+                     <th colspan="3">Doces</th>
+                  </tr>
+                  <tr>
+                     <td>Croissant</td>
+                     <td>R$15.00</td>
+                     <td>R$18.50</td>
+                  </tr>
+                  <tr>
+                     <td>Bolo</td>
+                     <td>R$7.00</td>
+                     <td>R$12.50</td>
+                  </tr>
+                  </table>
+         </div>
+
+         
+         <br><br><hr><br><br>
+
+      <div class="link">
+         <a href="video.html"><strong>&larr;</strong> Videos</a>
+         
+         <a href="index.html" class="centro">Página principal</a>
+      
+         <a href=""></a>
+      </div>
+
+
+</body>
+</html>
